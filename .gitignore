@@ -1,0 +1,6 @@
+.vscode/
+.github/
+*.code-workspace
+.DS_Store
+.idea/
+*.log
